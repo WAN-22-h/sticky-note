@@ -1,6 +1,6 @@
 # 桌面待办便利贴（Desktop Sticky Note）
 
-一张会说话的便利贴：待办清单 + 甜美女声闹钟提醒 + 会动的小人 + 自定义背景 + 顶部贴边隐藏。
+便利贴：待办清单 + 人声自定义闹钟提醒 + 绘梨衣Q版提醒 + 自定义背景 + 顶部贴边隐藏。
 
 ![主界面](docs/preview_todo.png)
 ![闹钟提醒](docs/preview_reminder.png)
@@ -13,8 +13,8 @@
 - 每项任务可单独设置闹钟，两种提醒方式：
   - 常规提醒：语音播报“你该做{任务}了”
   - 自定义提醒语：播报你写的话（留空自动生成）
-- 闹钟到点：屏幕正中央弹出提醒窗口，**会动的小人**（弹跳 + 摇摆 + 呼吸缩放），
-  **甜美女声反复播报，直到点击“我知道了”才停止**
+- 闹钟到点：屏幕正中央弹出提醒窗口，**绘梨衣**（弹跳 + 摇摆 + 呼吸缩放），
+  **女声播报，直到点击“我知道了”才停止**
 - 自定义照片背景：自动盖半透明遮罩保证文字清晰
 - 数据自动保存（`todo_note_data.json`），重启自动恢复
 
@@ -25,12 +25,6 @@
 ```powershell
 python -m pip install -r requirements.txt
 python sticky_note.py
-```
-
-国内网络慢可加清华镜像：
-
-```powershell
-python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 也可以在 **Releases** 页面直接下载打包好的 `便利贴.exe`，朋友无需安装 Python。
